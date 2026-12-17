@@ -7,6 +7,7 @@ a{color:inherit;text-decoration:none}
 a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 h1,h2,h3,h4,p{margin:0}
 .wrap{max-width:720px;margin:0 auto;background:#ffffff;min-height:100vh}
+@media(min-width:1000px){.wrap{max-width:960px;box-shadow:0 0 0 1px #e0e0e0}.wrap .page>svg{height:300px}}
 .page[hidden]{display:none}
 .disp{font-family:"Space Grotesk",sans-serif}
 .serif{font-family:Newsreader,Georgia,serif}
@@ -19,6 +20,7 @@ h1,h2,h3,h4,p{margin:0}
 .mast{position:relative;background:#0a0a0a;color:#fff;overflow:hidden}
 .mast-art{position:absolute;inset:0;opacity:.8;-webkit-mask-image:linear-gradient(105deg,transparent 38%,#000 80%);mask-image:linear-gradient(105deg,transparent 38%,#000 80%)}
 .mast-art svg{width:100%;height:100%;display:block}
+.mast-art{-webkit-mask-image:linear-gradient(105deg,transparent 38%,#000 80%),linear-gradient(180deg,#000 62%,transparent 86%);mask-image:linear-gradient(105deg,transparent 38%,#000 80%),linear-gradient(180deg,#000 62%,transparent 86%);-webkit-mask-composite:source-in;mask-composite:intersect}
 .mast-in{position:relative;padding:18px 48px 0}
 .langbar{display:flex;justify-content:flex-end;margin-bottom:10px}
 .lang{display:inline-flex;border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:2px}
